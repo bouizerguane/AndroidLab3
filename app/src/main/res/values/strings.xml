@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab3</string>
+    <string-array name="villes">
+        <item>Rabat</item>
+        <item>Agadir</item>
+        <item>Casablanca</item>
+        <item>Tanger</item>
+    </string-array>
+</resources>
